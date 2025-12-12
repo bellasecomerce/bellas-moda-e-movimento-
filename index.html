@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bella's Moda e Movimento</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="logo">
+        <h1>Bella's <span>Moda & Movimento</span></h1>
+      </div>
+      <nav class="main-nav">
+        <a href="#collections">Coleções</a>
+        <a href="#products">Produtos</a>
+        <a href="#about">Sobre</a>
+        <a href="#contact">Contato</a>
+      </nav>
+      <button id="cart-button" class="cart-btn" aria-label="Carrinho (0)">
+        🛒 <span id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <h2>Elegância que acompanha seus movimentos</h2>
+          <p>Lingerie · Fitness · Pijamas · Moda Praia · Casual</p>
+          <a href="#products" class="btn-primary">Ver Coleções</a>
+        </div>
+        <div class="hero-image">
+          <!-- substitua pela imagem real -->
+          <div class="placeholder-img">Imagem da Coleção</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="collections wrap">
+      <h3>Coleções em destaque</h3>
+      <div class="grid">
+        <div class="card">
+          <h4>Lingerie Premium</h4>
+          <p>Conforto e delicadeza para o dia a dia.</p>
+        </div>
+        <div class="card">
+          <h4>Fitness Power</h4>
+          <p>Performance com estilo.</p>
+        </div>
+        <div class="card">
+          <h4>Moda Praia 2025</h4>
+          <p>Verão com caimento perfeito.</p>
+        </div>
+        <div class="card">
+          <h4>Conforto (Pijamas)</h4>
+          <p>Maciez para todas as noites.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="wrap products">
+      <h3>Produtos</h3>
+      <div id="product-grid" class="grid product-grid">
+        <!-- produtos injetados por JS -->
+      </div>
+    </section>
+
+    <section id="about" class="wrap about">
+      <h3>Sobre a Bella's</h3>
+      <p>
+        Bella’s Moda e Movimento Ltda. une estilo, conforto e autoestima. Trabalhamos com peças escolhidas a dedo para acompanhar seus movimentos - do treino ao descanso.
+      </p>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <h3>Contato</h3>
+      <p>Loja física: Rua Exemplo, 123 — Bairro — Cidade</p>
+      <p>Horário: Seg–Sex 9h–18h | Sáb 9h–14h</p>
+      <p>Instagram: <a href="https://instagram.com/" target="_blank">@bellasmoda</a></p>
+      <p>WhatsApp da loja: <strong id="shop-phone-display">+55 XX 9XXXX-XXXX</strong></p>
+    </section>
+  </main>
+
+  <!-- Carrinho modal -->
+  <div id="cart-modal" class="cart-modal hidden" aria-hidden="true">
+    <div class="cart-content">
+      <button id="close-cart" class="close">✕</button>
+      <h4>Seu carrinho</h4>
+      <div id="cart-items"></div>
+      <div class="cart-summary">
+        <div>Subtotal: <strong id="cart-subtotal">R$ 0,00</strong></div>
+      </div>
+
+      <div class="checkout-area">
+        <h5>Finalizar pedido</h5>
+        <form id="checkout-form">
+          <label>Nome
+            <input type="text" name="customerName" required>
+          </label>
+          <label>Endereço (opcional)
+            <input type="text" name="address">
+          </label>
+          <label>Forma de envio
+            <select name="shipping">
+              <option value="retirada">Retirada na loja</option>
+              <option value="entrega">Entrega (calculada depois)</option>
+            </select>
+          </label>
+          <div class="checkout-actions">
+            <button type="submit" class="btn-primary">Enviar pedido por WhatsApp</button>
+            <button type="button" id="pay-link-btn" class="btn-secondary">Gerar link de pagamento</button>
+          </div>
+        </form>
+        <small class="note">Observação: o link de pagamento precisa ser configurado pela dona da loja na área indicada (sua mãe).</small>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> Bella's Moda e Movimento Ltda. — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
